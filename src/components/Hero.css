@@ -1,0 +1,67 @@
+.hero {
+  padding: 3.5rem 0 3rem;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.5rem 3.5rem;
+  align-items: center;
+}
+
+.hero__eyebrow {
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.85rem;
+}
+
+.hero__title {
+  font-size: clamp(1.85rem, 3.5vw, 2.6rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin-bottom: 1.1rem;
+}
+
+.hero__title span {
+  display: block;
+}
+
+.hero__subtitle {
+  color: var(--muted);
+  font-size: 0.98rem;
+  max-width: 36em;
+  margin-bottom: 1.5rem;
+  line-height: 1.75;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.hero__curve {
+  border: 1px solid var(--line);
+  padding: 1.15rem 1rem 0.75rem;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero__curve-caption {
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  text-align: right;
+}
+
+@media (max-width: 800px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}

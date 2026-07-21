@@ -1,0 +1,89 @@
+.philosophy__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  border: 1px solid var(--line);
+  margin-bottom: 1.5rem;
+}
+
+.philosophy__list > li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.2rem 1.25rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.philosophy__list > li:nth-child(3n) {
+  border-right: none;
+}
+
+.philosophy__list > li:nth-last-child(-n + 3) {
+  border-bottom: none;
+}
+
+.philosophy__num {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.philosophy__list h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  line-height: 1.35;
+}
+
+.philosophy__list p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.philosophy__closing {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--fg);
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--fg);
+  font-style: italic;
+  max-width: 48rem;
+}
+
+@media (max-width: 900px) {
+  .philosophy__list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .philosophy__list > li:nth-child(3n) {
+    border-right: 1px solid var(--line);
+  }
+
+  .philosophy__list > li:nth-child(2n) {
+    border-right: none;
+  }
+
+  .philosophy__list > li:nth-last-child(-n + 3) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .philosophy__list > li:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .philosophy__list {
+    grid-template-columns: 1fr;
+  }
+
+  .philosophy__list > li {
+    border-right: none !important;
+  }
+
+  .philosophy__list > li:last-child {
+    border-bottom: none !important;
+  }
+}
